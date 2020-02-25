@@ -1,0 +1,50 @@
+| Title                     | Description                           |
+|---------------------------------|----------------------------------------|
+| edinet_code                     | EDINETコード                           |
+| sec_code                        | SECコード                              |
+| jcn                             | 法人番号                               |
+| filer_name                      | 会社名                                 |
+| fiscal_year                     | 会計年度                               |
+| fiscal_period                   | 会計期間                               |
+| submit_date                     | 有価証券報告書提出日                   |
+| period_start                    | 会計期間開始日                         |
+| period_end                      | 会計期間終了日                         |
+| doc_id                          | 有価証券報告書id   (*.txtのファイル名) |
+| doc_description                 | 有価証券報告書名                       |
+| doc_path                        | 有価証券報告書path   (*.txtのパス)     |
+| csr_title                       | CSR/ESGレポート名                      |
+| csr_path                        | CSR/ESGレポートpath   (*.pdfのパス)    |
+| consolidated_flag               | 単体/連結区分(連結の場合1)             |
+| market_sector                   | 市場区分                               |
+| industry_code                   | 東証33業種                             |
+| number_of_month_for_settlement  | 決算月数                               |
+| number_of_shares_issued         | 期末発行済株式数                       |
+| net_sales                       | 売上高                                 |
+| operating_income                | 営業利益                               |
+| ordinary_income                 | 経常利益                               |
+| profit                          | 親会社株主に帰属する当期純利益         |
+| total_assets                    | 総資産                                 |
+| net_assets                      | 純資産                                 |
+| net_worth                       | 自己資本                               |
+| dividend                        | 配当金総額                             |
+| annual_dividends_per_share      | 1株当たり年間配当金                    |
+| profit_per_share                | 1株当たり当期純利益                    |
+| net_assets_per_share            | 1株当たり純資産                        |
+| net_assets_for_preferred_shares | 優先株純資産                           |
+| dividends_for_preferred_shares  | 優先配当金総額                         |
+| average_total_assets            | 期中平均総資産                         |
+| average_net_assets              | 期中平均純資産                         |
+| average_net_worth               | 期中平均自己資本                       |
+| average_dividend                | 期中平均優先株純資産                   |
+| roe                             | ROE                                    |
+| roa                             | ROA                                    |
+| operating_income_on_sales       | 営業利益率                             |
+| ordinary_income_on_sales        | 経常利益率                             |
+| capital_ratio                   | 自己資本比率                           |
+| dividend_payout_ratio           | 配当性向                               |
+| doe                             | 純資産配当率(DOE)                      |
+| open                            | 始値（会計期間初日）                   |
+| high                            | 高値（会計期間内）                     |
+| low                             | 安値（会計期間内）                     |
+| close                           | 終値（会計期間末日）                   |
+| average                         | 終値平均（会計期間内）                 |
